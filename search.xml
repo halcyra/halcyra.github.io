@@ -21,11 +21,13 @@
   <entry>
     <title>反重力登录遇到”您用来扫描二维码的设备用于验证的次数过多”解决方法补充</title>
     <url>/2026/12/06/%E5%8F%8D%E9%87%8D%E5%8A%9B%E7%99%BB%E5%BD%95%E9%81%87%E5%88%B0%E2%80%9D%E6%82%A8%E7%94%A8%E6%9D%A5%E6%89%AB%E6%8F%8F%E4%BA%8C%E7%BB%B4%E7%A0%81%E7%9A%84%E8%AE%BE%E5%A4%87%E7%94%A8%E4%BA%8E%E9%AA%8C%E8%AF%81%E7%9A%84%E6%AC%A1%E6%95%B0%E8%BF%87%E5%A4%9A%E2%80%9D%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95%E8%A1%A5%E5%85%85/</url>
-    <content><![CDATA[<p>参考了<a class="link"   href="https://linux.do/t/topic/3292761" >这篇帖子<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>的方法，还是提示“您用来扫描二维码的设备用于验证的次数过多”。后来把节点切到美国，去 <a class="link"   href="https://app.textverified.com/rentals" >Textverified<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a> 租了个号码，1.8 美元一天，最多发三次。照着图填收件号码和短信内容，<strong>号码不要加 <code>+</code>，空格也去掉</strong>。这次换成 <code>244444</code> 短码后，我就验证成功了。</p>
+    <content><![CDATA[<p>参考了<a class="link"   href="https://linux.do/t/topic/3292761" >这篇帖子<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>的方法，大概就是谷歌要求扫码验证，手机扫码之后提示“您用来扫描二维码的设备用于验证的次数过多”，按照佬的方法就是提取二维码中的链接，然后手动发送短信给谷歌，但最后还是提示“您用来扫描二维码的设备用于验证的次数过多”。这个风控应该跟手机插卡有关系，直接扫码和发短信其实是一样的，如果都是一张手机卡的话。</p>
+<p>所以方法基本上就是换个卡或者手机号。如果用的IOS好像还可以用油管验证，但是博主没有IOS设备就没验证。</p>
+<p>于是可以去 <a class="link"   href="https://app.textverified.com/rentals" >Textverified<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a> 租了个号码，1.8 美元一天，最多发三次。<strong>一定要切换到美国节点，不然短信发过去没反应</strong>，照着图填收件号码和短信内容，号码不要加 <code>+</code>，空格也去掉。这次换成 <code>244444</code> 短码后，我就验证成功了。</p>
 <p><img  
                      lazyload
                      src="/images/loading.svg"
-                     data-src="/textverified-sms.webp"
+                     data-src="/images/textverified-sms.webp"
                       alt="Textverified 发送短信界面（图中带加号会报错）"
                 ></p>
 ]]></content>
